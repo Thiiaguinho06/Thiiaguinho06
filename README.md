@@ -5,7 +5,23 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0D1117,50:17366B,100:6A3DE8&text=Thiago%20Oliveira&fontColor=FFFFFF&fontSize=51&fontAlignY=38&desc=DESENVOLVEDOR%20FRONT-END%20%7C%20BRASILIA%20-%20DF&descAlignY=61&descSize=17&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3200&pause=850&color=75B7FF&center=true&vCenter=true&width=760&lines=Olá,+seja+bem-vindo+ao+meu+GitHub!;Desenvolvimento+Front-end+e+interfaces+responsivas;HTML+|+CSS+|+JavaScript+|+Python;Aprendendo,+criando+e+evoluindo+sempre" />
+
+<h3 align="center">
+  💻 Desenvolvedor Front-end Júnior
+</h3>
+
+<p align="center">
+  ✨ Transformando ideias em experiências digitais.
+</p>
+
+<p align="center">
+  🚀 HTML5 • CSS3 • JavaScript • Python • WordPress
+</p>
+
+<p align="center">
+  Apaixonado por tecnologia, interfaces modernas e aprendizado contínuo.
+</p>
+
 
 <p>
 <img src="https://img.shields.io/badge/Foco-Front--end%20Júnior-6A3DE8?style=for-the-badge" />
